@@ -1,0 +1,21 @@
+{
+  "name": "VidTrace Smart-Quiz",
+  "short_name": "VidTrace",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1F4E79",
+  "background_color": "#F2F5F9",
+  "description": "Turn any YouTube video into an accessible quiz instantly",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='32' fill='%231F4E79'/><text x='96' y='130' font-size='120' text-anchor='middle' fill='white'>⚡</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='64' fill='%231F4E79'/><text x='256' y='350' font-size='320' text-anchor='middle' fill='white'>⚡</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

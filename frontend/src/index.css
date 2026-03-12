@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.neuro-mode {
+  font-family: 'OpenDyslexic', sans-serif !important;
+  font-size: 20px !important;
+  line-height: 1.8 !important;
+  background-color: #FFF9E6 !important;
+  color: #1A1A2E;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
